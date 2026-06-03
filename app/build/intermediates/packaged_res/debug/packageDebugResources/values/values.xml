@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#0A0E14</color>
+    <string name="accessibility_service_description">Executes tap, swipe, and gesture automation for configured profiles and event packs.</string>
+    <string name="app_name">Smart Automation</string>
+    <string name="notification_channel_automation">Automation Session</string>
+    <string name="notification_running">Automation running: %1$s</string>
+    <string name="overlay_pause">Pause</string>
+    <string name="overlay_start">Start</string>
+    <string name="overlay_stop">Stop</string>
+    <style name="Theme.SmartAutomation" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">#FF0A0E14</item>
+        <item name="android:windowBackground">#FF0A0E14</item>
+    </style>
+</resources>

@@ -1,0 +1,415 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.smartautomation.eventmanager"
+4    android:versionCode="1"
+5    android:versionName="1.0.0-mvp" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="29"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+11-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:5:5-78
+11-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:5:22-75
+12    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+12-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:6:5-77
+12-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:6:22-74
+13    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+13-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:7:5-89
+13-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:7:22-86
+14    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+14-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:8:5-77
+14-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:8:22-74
+15    <uses-permission android:name="android.permission.WAKE_LOCK" />
+15-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:9:5-68
+15-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:9:22-65
+16    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+16-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:10:5-11:53
+16-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:10:22-74
+17
+18    <queries>
+18-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:13:5-18:15
+19        <intent>
+19-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:14:9-17:18
+20            <action android:name="android.intent.action.MAIN" />
+20-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:15:13-65
+20-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:15:21-62
+21
+22            <category android:name="android.intent.category.LAUNCHER" />
+22-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:16:13-73
+22-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:16:23-70
+23        </intent>
+24    </queries>
+25
+26    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+26-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:24:5-79
+26-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:24:22-76
+27    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+27-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:25:5-81
+27-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:25:22-78
+28
+29    <permission
+29-->[androidx.core:core:1.13.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\7083c80031edfa5cedae49613e1f4f6f\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+30        android:name="com.smartautomation.eventmanager.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+30-->[androidx.core:core:1.13.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\7083c80031edfa5cedae49613e1f4f6f\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+31        android:protectionLevel="signature" />
+31-->[androidx.core:core:1.13.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\7083c80031edfa5cedae49613e1f4f6f\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+32
+33    <uses-permission android:name="com.smartautomation.eventmanager.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+33-->[androidx.core:core:1.13.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\7083c80031edfa5cedae49613e1f4f6f\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+33-->[androidx.core:core:1.13.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\7083c80031edfa5cedae49613e1f4f6f\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+34
+35    <application
+35-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:20:5-75:19
+36        android:name="com.smartautomation.eventmanager.SmartAutomationApp"
+36-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:21:9-43
+37        android:allowBackup="true"
+37-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:22:9-35
+38        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+38-->[androidx.core:core:1.13.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\7083c80031edfa5cedae49613e1f4f6f\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+39        android:debuggable="true"
+40        android:extractNativeLibs="false"
+41        android:icon="@mipmap/ic_launcher"
+41-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:23:9-43
+42        android:label="@string/app_name"
+42-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:24:9-41
+43        android:roundIcon="@mipmap/ic_launcher_round"
+43-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:25:9-54
+44        android:supportsRtl="true"
+44-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:26:9-35
+45        android:testOnly="true"
+46        android:theme="@style/Theme.SmartAutomation" >
+46-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:27:9-53
+47        <activity
+47-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:30:9-38:20
+48            android:name="com.smartautomation.eventmanager.MainActivity"
+48-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:31:13-41
+49            android:exported="true"
+49-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:32:13-36
+50            android:theme="@style/Theme.SmartAutomation" >
+50-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:33:13-57
+51            <intent-filter>
+51-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:34:13-37:29
+52                <action android:name="android.intent.action.MAIN" />
+52-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:15:13-65
+52-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:15:21-62
+53
+54                <category android:name="android.intent.category.LAUNCHER" />
+54-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:16:13-73
+54-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:16:23-70
+55            </intent-filter>
+56        </activity>
+57
+58        <service
+58-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:40:9-50:19
+59            android:name="com.smartautomation.eventmanager.automation.AutomationAccessibilityService"
+59-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:41:13-70
+60            android:exported="false"
+60-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:42:13-37
+61            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+61-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:43:13-79
+62            <intent-filter>
+62-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:44:13-46:29
+63                <action android:name="android.accessibilityservice.AccessibilityService" />
+63-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:45:17-92
+63-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:45:25-89
+64            </intent-filter>
+65
+66            <meta-data
+66-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:47:13-49:72
+67                android:name="android.accessibilityservice"
+67-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:48:17-60
+68                android:resource="@xml/accessibility_service_config" />
+68-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:49:17-69
+69        </service>
+70        <service
+70-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:52:9-59:19
+71            android:name="com.smartautomation.eventmanager.service.AutomationForegroundService"
+71-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:53:13-64
+72            android:exported="false"
+72-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:54:13-37
+73            android:foregroundServiceType="specialUse" >
+73-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:55:13-55
+74            <property
+74-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:56:13-58:54
+75                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+75-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:57:17-76
+76                android:value="automation_session" />
+76-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:58:17-51
+77        </service>
+78        <service
+78-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:61:9-63:40
+79            android:name="com.smartautomation.eventmanager.overlay.OverlayControlService"
+79-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:62:13-58
+80            android:exported="false" />
+80-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:63:13-37
+81
+82        <provider
+83            android:name="androidx.startup.InitializationProvider"
+83-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:66:13-67
+84            android:authorities="com.smartautomation.eventmanager.androidx-startup"
+84-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:67:13-68
+85            android:exported="false" >
+85-->C:\Users\Fexdr\Projects\smart-automation-event-manager\app\src\main\AndroidManifest.xml:68:13-37
+86            <meta-data
+86-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\6034eb3baaab5ba253b999e60899b2e7\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+87                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+87-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\6034eb3baaab5ba253b999e60899b2e7\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+88                android:value="androidx.startup" />
+88-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\6034eb3baaab5ba253b999e60899b2e7\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+89            <meta-data
+89-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\9ea56ae5be179fffdf4893236e3106c6\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+90                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+90-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\9ea56ae5be179fffdf4893236e3106c6\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+91                android:value="androidx.startup" />
+91-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\9ea56ae5be179fffdf4893236e3106c6\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+92            <meta-data
+92-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\91dfd86316f3c2422c0f906a78f8d0d1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+93                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+93-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\91dfd86316f3c2422c0f906a78f8d0d1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+94                android:value="androidx.startup" />
+94-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\91dfd86316f3c2422c0f906a78f8d0d1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+95        </provider>
+96
+97        <activity
+97-->[androidx.compose.ui:ui-tooling-android:1.6.8] C:\Users\Fexdr\.gradle\caches\8.13\transforms\f1897f39a28bc110c55a228be01017d2\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+98            android:name="androidx.compose.ui.tooling.PreviewActivity"
+98-->[androidx.compose.ui:ui-tooling-android:1.6.8] C:\Users\Fexdr\.gradle\caches\8.13\transforms\f1897f39a28bc110c55a228be01017d2\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+99            android:exported="true" />
+99-->[androidx.compose.ui:ui-tooling-android:1.6.8] C:\Users\Fexdr\.gradle\caches\8.13\transforms\f1897f39a28bc110c55a228be01017d2\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+100        <activity
+100-->[androidx.compose.ui:ui-test-manifest:1.6.8] C:\Users\Fexdr\.gradle\caches\8.13\transforms\ffce44a9f0627c0ed89f214e1ab7a0e2\transformed\ui-test-manifest-1.6.8\AndroidManifest.xml:23:9-25:39
+101            android:name="androidx.activity.ComponentActivity"
+101-->[androidx.compose.ui:ui-test-manifest:1.6.8] C:\Users\Fexdr\.gradle\caches\8.13\transforms\ffce44a9f0627c0ed89f214e1ab7a0e2\transformed\ui-test-manifest-1.6.8\AndroidManifest.xml:24:13-63
+102            android:exported="true" />
+102-->[androidx.compose.ui:ui-test-manifest:1.6.8] C:\Users\Fexdr\.gradle\caches\8.13\transforms\ffce44a9f0627c0ed89f214e1ab7a0e2\transformed\ui-test-manifest-1.6.8\AndroidManifest.xml:25:13-36
+103
+104        <service
+104-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:39:9-45:35
+105            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+105-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:40:13-88
+106            android:directBootAware="false"
+106-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:41:13-44
+107            android:enabled="@bool/enable_system_alarm_service_default"
+107-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:42:13-72
+108            android:exported="false" />
+108-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:43:13-37
+109        <service
+109-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:46:9-52:35
+110            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+110-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:47:13-84
+111            android:directBootAware="false"
+111-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:48:13-44
+112            android:enabled="@bool/enable_system_job_service_default"
+112-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:49:13-70
+113            android:exported="true"
+113-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:50:13-36
+114            android:permission="android.permission.BIND_JOB_SERVICE" />
+114-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:51:13-69
+115        <service
+115-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:53:9-59:35
+116            android:name="androidx.work.impl.foreground.SystemForegroundService"
+116-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:54:13-81
+117            android:directBootAware="false"
+117-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:55:13-44
+118            android:enabled="@bool/enable_system_foreground_service_default"
+118-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:56:13-77
+119            android:exported="false" />
+119-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:57:13-37
+120
+121        <receiver
+121-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:61:9-66:35
+122            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+122-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:62:13-88
+123            android:directBootAware="false"
+123-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:63:13-44
+124            android:enabled="true"
+124-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:64:13-35
+125            android:exported="false" />
+125-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:65:13-37
+126        <receiver
+126-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:67:9-77:20
+127            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+127-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:68:13-106
+128            android:directBootAware="false"
+128-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:69:13-44
+129            android:enabled="false"
+129-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:70:13-36
+130            android:exported="false" >
+130-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:71:13-37
+131            <intent-filter>
+131-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:73:13-76:29
+132                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+132-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:74:17-87
+132-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:74:25-84
+133                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+133-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:75:17-90
+133-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:75:25-87
+134            </intent-filter>
+135        </receiver>
+136        <receiver
+136-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:78:9-88:20
+137            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+137-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:79:13-104
+138            android:directBootAware="false"
+138-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:80:13-44
+139            android:enabled="false"
+139-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:81:13-36
+140            android:exported="false" >
+140-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:82:13-37
+141            <intent-filter>
+141-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:84:13-87:29
+142                <action android:name="android.intent.action.BATTERY_OKAY" />
+142-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:85:17-77
+142-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:85:25-74
+143                <action android:name="android.intent.action.BATTERY_LOW" />
+143-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:86:17-76
+143-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:86:25-73
+144            </intent-filter>
+145        </receiver>
+146        <receiver
+146-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:89:9-99:20
+147            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+147-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:90:13-104
+148            android:directBootAware="false"
+148-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:91:13-44
+149            android:enabled="false"
+149-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:92:13-36
+150            android:exported="false" >
+150-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:93:13-37
+151            <intent-filter>
+151-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:95:13-98:29
+152                <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+152-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:96:17-83
+152-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:96:25-80
+153                <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+153-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:97:17-82
+153-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:97:25-79
+154            </intent-filter>
+155        </receiver>
+156        <receiver
+156-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:100:9-109:20
+157            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+157-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:101:13-103
+158            android:directBootAware="false"
+158-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:102:13-44
+159            android:enabled="false"
+159-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:103:13-36
+160            android:exported="false" >
+160-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:104:13-37
+161            <intent-filter>
+161-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:106:13-108:29
+162                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+162-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:107:17-79
+162-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:107:25-76
+163            </intent-filter>
+164        </receiver>
+165        <receiver
+165-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:110:9-121:20
+166            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+166-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:111:13-88
+167            android:directBootAware="false"
+167-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:112:13-44
+168            android:enabled="false"
+168-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:113:13-36
+169            android:exported="false" >
+169-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:114:13-37
+170            <intent-filter>
+170-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:116:13-120:29
+171                <action android:name="android.intent.action.BOOT_COMPLETED" />
+171-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:117:17-79
+171-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:117:25-76
+172                <action android:name="android.intent.action.TIME_SET" />
+172-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:118:17-73
+172-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:118:25-70
+173                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+173-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:119:17-81
+173-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:119:25-78
+174            </intent-filter>
+175        </receiver>
+176        <receiver
+176-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:122:9-131:20
+177            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+177-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:123:13-99
+178            android:directBootAware="false"
+178-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:124:13-44
+179            android:enabled="@bool/enable_system_alarm_service_default"
+179-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:125:13-72
+180            android:exported="false" >
+180-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:126:13-37
+181            <intent-filter>
+181-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:128:13-130:29
+182                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+182-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:129:17-98
+182-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:129:25-95
+183            </intent-filter>
+184        </receiver>
+185        <receiver
+185-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:132:9-142:20
+186            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+186-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:133:13-78
+187            android:directBootAware="false"
+187-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:134:13-44
+188            android:enabled="true"
+188-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:135:13-35
+189            android:exported="true"
+189-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:136:13-36
+190            android:permission="android.permission.DUMP" >
+190-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:137:13-57
+191            <intent-filter>
+191-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:139:13-141:29
+192                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+192-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:140:17-88
+192-->[androidx.work:work-runtime:2.9.0] C:\Users\Fexdr\.gradle\caches\8.13\transforms\340a3a35889ace3b8a890c289022a730\transformed\work-runtime-2.9.0\AndroidManifest.xml:140:25-85
+193            </intent-filter>
+194        </receiver>
+195
+196        <service
+196-->[androidx.room:room-runtime:2.6.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\bbe1434161e42602c82ce6add8934335\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+197            android:name="androidx.room.MultiInstanceInvalidationService"
+197-->[androidx.room:room-runtime:2.6.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\bbe1434161e42602c82ce6add8934335\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+198            android:directBootAware="true"
+198-->[androidx.room:room-runtime:2.6.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\bbe1434161e42602c82ce6add8934335\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+199            android:exported="false" />
+199-->[androidx.room:room-runtime:2.6.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\bbe1434161e42602c82ce6add8934335\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+200
+201        <receiver
+201-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\91dfd86316f3c2422c0f906a78f8d0d1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+202            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+202-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\91dfd86316f3c2422c0f906a78f8d0d1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+203            android:directBootAware="false"
+203-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\91dfd86316f3c2422c0f906a78f8d0d1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+204            android:enabled="true"
+204-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\91dfd86316f3c2422c0f906a78f8d0d1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+205            android:exported="true"
+205-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\91dfd86316f3c2422c0f906a78f8d0d1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+206            android:permission="android.permission.DUMP" >
+206-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\91dfd86316f3c2422c0f906a78f8d0d1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+207            <intent-filter>
+207-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\91dfd86316f3c2422c0f906a78f8d0d1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+208                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+208-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\91dfd86316f3c2422c0f906a78f8d0d1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+208-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\91dfd86316f3c2422c0f906a78f8d0d1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+209            </intent-filter>
+210            <intent-filter>
+210-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\91dfd86316f3c2422c0f906a78f8d0d1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+211                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+211-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\91dfd86316f3c2422c0f906a78f8d0d1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+211-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\91dfd86316f3c2422c0f906a78f8d0d1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+212            </intent-filter>
+213            <intent-filter>
+213-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\91dfd86316f3c2422c0f906a78f8d0d1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+214                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+214-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\91dfd86316f3c2422c0f906a78f8d0d1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+214-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\91dfd86316f3c2422c0f906a78f8d0d1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+215            </intent-filter>
+216            <intent-filter>
+216-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\91dfd86316f3c2422c0f906a78f8d0d1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+217                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+217-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\91dfd86316f3c2422c0f906a78f8d0d1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+217-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fexdr\.gradle\caches\8.13\transforms\91dfd86316f3c2422c0f906a78f8d0d1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+218            </intent-filter>
+219        </receiver>
+220    </application>
+221
+222</manifest>

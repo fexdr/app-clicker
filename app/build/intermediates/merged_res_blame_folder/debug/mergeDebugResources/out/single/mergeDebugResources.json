@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.smartautomation.eventmanager.app-debug-68:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.smartautomation.eventmanager.app-main-70:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.smartautomation.eventmanager.app-debug-68:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.smartautomation.eventmanager.app-main-70:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.smartautomation.eventmanager.app-debug-68:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.smartautomation.eventmanager.app-main-70:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.smartautomation.eventmanager.app-debug-68:/xml_accessibility_service_config.xml.flat",
+        "source": "com.smartautomation.eventmanager.app-main-70:/xml/accessibility_service_config.xml"
+    }
+]

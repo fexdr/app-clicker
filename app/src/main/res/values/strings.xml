@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Automation</string>
+    <string name="accessibility_service_description">Executes tap, swipe, and gesture automation for configured profiles and event packs.</string>
+    <string name="notification_channel_automation">Automation Session</string>
+    <string name="notification_running">Automation running: %1$s</string>
+    <string name="overlay_start">Start</string>
+    <string name="overlay_stop">Stop</string>
+    <string name="overlay_pause">Pause</string>
+</resources>
